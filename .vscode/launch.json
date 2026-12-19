@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "receipt",
+      "request": "launch",
+      "type": "dart",
+      "args": ["--dart-define=ANTHROPIC_API_KEY=sk-ant-ដាក់key-របស់អ្នក"]
+    }
+  ]
+}
